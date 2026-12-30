@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "properties": {
+    "modelId": {
+      "type": "string",
+      "enum": [
+        "amazon.nova-micro-v1:0",
+        "amazon.nova-lite-v1:0",
+        "amazon.nova-pro-v1:0"
+      ]
+    },
+    "temperature": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "maxTokens": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 300
+    }
+  },
+  "required": [
+    "modelId",
+    "temperature",
+    "maxTokens"
+  ],
+  "additionalProperties": false
+}
